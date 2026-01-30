@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="index.css" />
+    <style>
+        .weather-container{
+            display: flex;
+            height: 200px;
+            gap: 40px;
+            background-color: slategray;
+            border-radius: 30px;
+            height: 400px;
+            align-items: center;
+        }.temperature{
+            font-size: 4rem;
+        }
+        body{
+            font-size: 4rem;
+        }
+        .date-time{
+            font-size: 2rem;
+        }img{
+            height: 50px;
+        }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="input-container">
+        <input type="text" name="" id="in" placeholder="Enter Location" />
+        <button id="btn">Search</button>
+      </div>
+    </header>
+    <main>
+      <div class="weather-container">
+        <div class="temperature">12.5 C</div>
+        <div class="location-data">
+          <div id="location">Delhi</div>
+          <div class="date-time">
+            <span class="time">2am</span>
+            <span class="day">sunday</span>
+            <span class="date">20 feb</span>
+          </div>
+        </div>
+        <div class="weather-status">
+          <div class="icon"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6aOZrj7c3GbBYNAWHbZebGrYCikhVzNutRbG5XdfgFg&s" alt=""></div>
+          <div class="condition">sunny</div>
+        </div>
+      </div>
+    </main>
+    <script src="index.js">
+
+    </script>
+  </body>
+</html>
